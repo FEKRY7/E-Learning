@@ -266,20 +266,5 @@ export class AuthProvider {
 }
 
 
-// if (!isEmailExist.confirmEmail) {
-//   const OTP = this.otpService.generateOtpWithExpireDate();
-
-//   isEmailExist.OTP = {
-//     OTPCode: OTP.OTPCode,
-//     expireDate: OTP.expireDate,
-//   };
-
-//   await this.usersRepository.save(isEmailExist);
-
-//   await this.mailService.sendOtpEmailTemplate(email, OTP.OTPCode);
-
-//   throw new NotFoundException('Confirm Your Email First, OTP sent');
-// }
-
 
 
